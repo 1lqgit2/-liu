@@ -1,0 +1,9 @@
+16:56:56 === poses ===
+16:56:59 pose_idle error HTTP Error 503: Service Unavailable
+16:57:49 pose_idle OK 66063
+16:57:49   saved pose_idle (627, 888)
+16:58:37 pose_grab OK 66095
+16:58:37   saved pose_grab (627, 888)
+16:59:25 pose_fly OK 66181
+16:59:25   saved pose_fly (627, 888)
+17:00:09 === done ===

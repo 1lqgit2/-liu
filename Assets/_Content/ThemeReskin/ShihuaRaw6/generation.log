@@ -1,0 +1,13 @@
+17:00:45 === start ===
+17:00:47 pose_grab2 error HTTP Error 503: Service Unavailable
+17:01:35 pose_grab2 error HTTP Error 503: Service Unavailable
+17:02:26 pose_grab2 error HTTP Error 503: Service Unavailable
+17:03:15 pose_grab2 OK 54762
+17:03:15   saved pose_grab2 (627, 888)
+17:04:02 pose_fly2 error HTTP Error 503: Service Unavailable
+17:04:50 pose_fly2 error HTTP Error 503: Service Unavailable
+17:05:39 pose_fly2 OK 48954
+17:05:39   saved pose_fly2 (627, 888)
+17:06:27 tex_cliff2 OK 74704
+17:06:27   saved tex_cliff2 (768, 716)
+17:07:11 === done ===
